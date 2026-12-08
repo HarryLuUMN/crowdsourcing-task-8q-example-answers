@@ -1,0 +1,30 @@
+Set A, B, C, D
+Point p, q, r, s
+
+Subset(A, B)
+Subset(D, C)
+Intersecting(B, C)
+Disjoint(A, C)
+Disjoint(D, B)
+
+In(p, A)
+In(p, B)
+NotIn(p, C)
+NotIn(p, D)
+
+In(q, B)
+In(q, C)
+NotIn(q, A)
+NotIn(q, D)
+
+In(r, C)
+In(r, D)
+NotIn(r, A)
+NotIn(r, B)
+
+In(s, B)
+NotIn(s, A)
+NotIn(s, C)
+NotIn(s, D)
+
+AutoLabel All

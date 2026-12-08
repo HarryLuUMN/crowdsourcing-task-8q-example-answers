@@ -1,0 +1,57 @@
+{
+  "tasks": [
+    {
+      "dsl": "knitscript",
+      "difficulty": "easy",
+      "title": "Plain Stockinette Swatch",
+      "file": "knitscript/easy.ks",
+      "current_checker_task_id": "knitscript-plain-v1"
+    },
+    {
+      "dsl": "knitscript",
+      "difficulty": "hard",
+      "title": "Ribbed Swatch",
+      "file": "knitscript/hard.ks",
+      "current_checker_task_id": "knitscript-ribbed-v1"
+    },
+    {
+      "dsl": "idyll",
+      "difficulty": "easy",
+      "title": "Quantity and Price Calculator",
+      "file": "idyll/easy.idyll"
+    },
+    {
+      "dsl": "idyll",
+      "difficulty": "hard",
+      "title": "Linked Sales Explorer",
+      "file": "idyll/hard.idyll",
+      "current_checker_task_id": "idyll-explorer-v2"
+    },
+    {
+      "dsl": "penrose",
+      "difficulty": "easy",
+      "title": "Nested Sets",
+      "file": "penrose/easy.substance",
+      "current_checker_task_id": "penrose-nested-v1"
+    },
+    {
+      "dsl": "penrose",
+      "difficulty": "hard",
+      "title": "Sets and Region Membership",
+      "file": "penrose/hard.substance"
+    },
+    {
+      "dsl": "vegalite",
+      "difficulty": "easy",
+      "title": "Category Sales Bar Chart",
+      "file": "vegalite/easy.json",
+      "current_checker_task_id": "vega-lite-bar-v1"
+    },
+    {
+      "dsl": "vegalite",
+      "difficulty": "hard",
+      "title": "Linked Sales Explorer",
+      "file": "vegalite/hard.json"
+    }
+  ]
+}

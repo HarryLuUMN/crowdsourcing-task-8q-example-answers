@@ -1,0 +1,40 @@
+{
+  "verified_at_utc": "2026-12-08T14:06:22.485Z",
+  "platform_commit": "f3460c4a9d1070a31628e60023ef95fce78dae3c",
+  "passed": true,
+  "calculator_control_combinations": 9,
+  "explorer_control_combinations": 16,
+  "files": [
+    {
+      "file": "idyll/easy.idyll",
+      "sha256": "0938d2e501fd0c924149ce09e99e1f6f0acd5094e9c5677fd037bcfcbdd2c217"
+    },
+    {
+      "file": "idyll/hard.idyll",
+      "sha256": "40bfc8e73b0157141be88f38194026d4caec0bfdd22d4553f7b7b78522e0e924"
+    }
+  ],
+  "checks": [
+    "quantity and price bindings",
+    "reactive total",
+    "linked table and chart",
+    "summary values",
+    "empty results",
+    "sandbox network isolation"
+  ],
+  "vega_hard": {
+    "passed": true,
+    "file": "vegalite/hard.json",
+    "browser_state_cases": 7,
+    "checks": [
+      "generated range input",
+      "physical horizontal brush",
+      "selected-point opacity",
+      "linked category totals",
+      "threshold changes preserve brush",
+      "empty results and restoration",
+      "physical double-click clears brush"
+    ],
+    "sha256": "5afcb90b0f1dd132961709402b1d175ab8f5db17a6470e3e8eb6227b18250d4e"
+  }
+}
