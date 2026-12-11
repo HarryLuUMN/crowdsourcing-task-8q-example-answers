@@ -1,0 +1,1102 @@
+{
+  "verified_at_utc": "2026-12-08T14:06:18.095806+00:00",
+  "platform_commit": "f3460c4a9d1070a31628e60023ef95fce78dae3c",
+  "passed": true,
+  "answer_count": 8,
+  "passed_answers": 8,
+  "note": "Revised requirements are validated by these reference-answer checks; this does not install new production task checkers.",
+  "results": [
+    {
+      "dsl": "knitscript",
+      "difficulty": "easy",
+      "title": "Plain Stockinette Swatch",
+      "file": "knitscript/easy.ks",
+      "current_checker_task_id": "knitscript-plain-v1",
+      "sha256": "b5400b6348640fa44cf8578e47eb7d423a503575e9bbacf9feb58607f1af43dd",
+      "compiled": true,
+      "passed": true,
+      "validation": {
+        "method": "existing platform checker",
+        "check": {
+          "task_id": "knitscript-plain-v1",
+          "passed": true,
+          "passed_count": 6,
+          "total_count": 6,
+          "tests": [
+            {
+              "id": "compiles",
+              "label": "Program compiles",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "cast-on",
+              "label": "Secure cast-on",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "rows",
+              "label": "Six complete ten-stitch fabric rows",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "beds",
+              "label": "Required stitch-bed pattern",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "carriers",
+              "label": "Required yarn sections",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "finish",
+              "label": "Carrier setup and finishing",
+              "passed": true,
+              "message": "Requirement satisfied."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dsl": "knitscript",
+      "difficulty": "hard",
+      "title": "Ribbed Swatch",
+      "file": "knitscript/hard.ks",
+      "current_checker_task_id": "knitscript-ribbed-v1",
+      "sha256": "182bd87b23f82397ffd907e00bf593db7969bf14829ca12b9815e7681b54a389",
+      "compiled": true,
+      "passed": true,
+      "validation": {
+        "method": "existing platform checker",
+        "check": {
+          "task_id": "knitscript-ribbed-v1",
+          "passed": true,
+          "passed_count": 6,
+          "total_count": 6,
+          "tests": [
+            {
+              "id": "compiles",
+              "label": "Program compiles",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "cast-on",
+              "label": "Secure cast-on",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "rows",
+              "label": "Six complete ten-stitch fabric rows",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "beds",
+              "label": "Required stitch-bed pattern",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "carriers",
+              "label": "Required yarn sections",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "finish",
+              "label": "Carrier setup and finishing",
+              "passed": true,
+              "message": "Requirement satisfied."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dsl": "idyll",
+      "difficulty": "easy",
+      "title": "Quantity and Price Calculator",
+      "file": "idyll/easy.idyll",
+      "sha256": "0938d2e501fd0c924149ce09e99e1f6f0acd5094e9c5677fd037bcfcbdd2c217",
+      "compiled": true,
+      "passed": true,
+      "validation": {
+        "passed": true,
+        "state_combinations": 220,
+        "checks": [
+          "two enabled bound sliders",
+          "initial values and bounds",
+          "quantity and unit price displays",
+          "quantity times unit price",
+          "reactive outputs across all integer combinations"
+        ],
+        "method": "compiled AST interaction simulation for the revised task"
+      }
+    },
+    {
+      "dsl": "idyll",
+      "difficulty": "hard",
+      "title": "Linked Sales Explorer",
+      "file": "idyll/hard.idyll",
+      "current_checker_task_id": "idyll-explorer-v2",
+      "sha256": "40bfc8e73b0157141be88f38194026d4caec0bfdd22d4553f7b7b78522e0e924",
+      "compiled": true,
+      "passed": true,
+      "validation": {
+        "method": "existing platform checker",
+        "check": {
+          "task_id": "idyll-explorer-v2",
+          "passed": true,
+          "passed_count": 5,
+          "total_count": 5,
+          "tests": [
+            {
+              "id": "controls",
+              "label": "Bound category and sales-threshold controls",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "views",
+              "label": "Linked table and point chart",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "filtered-views",
+              "label": "Table and chart apply both filters for every control combination",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "summary",
+              "label": "Reactive record count, total, and average",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "empty-state",
+              "label": "Empty results clear both views and show the required message",
+              "passed": true,
+              "message": "Requirement satisfied."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dsl": "penrose",
+      "difficulty": "easy",
+      "title": "Nested Sets",
+      "file": "penrose/easy.substance",
+      "current_checker_task_id": "penrose-nested-v1",
+      "sha256": "b9eddc4cabea96f608f17b1a3612796126b71bd6f0fb25c220f2e7237059e125",
+      "compiled": true,
+      "passed": true,
+      "validation": {
+        "method": "existing platform checker",
+        "check": {
+          "task_id": "penrose-nested-v1",
+          "passed": true,
+          "passed_count": 4,
+          "total_count": 4,
+          "tests": [
+            {
+              "id": "objects",
+              "label": "Required typed objects",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "labels",
+              "label": "Labels on all requested objects",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "Subset-A-B",
+              "label": "Subset(A, B)",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "Subset-B-C",
+              "label": "Subset(B, C)",
+              "passed": true,
+              "message": "Requirement satisfied."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dsl": "penrose",
+      "difficulty": "hard",
+      "title": "Sets and Region Membership",
+      "file": "penrose/hard.substance",
+      "sha256": "43e626c87838df5b2642275597920d1ab6956b18ed6909ef2e265f1ac37e7038",
+      "compiled": true,
+      "passed": true,
+      "validation": {
+        "method": "real compiled geometry against all revised relationships",
+        "runs": [
+          {
+            "compiled": true,
+            "passed": true,
+            "check": {
+              "task_id": "penrose-hard-reference",
+              "passed": true,
+              "passed_count": 23,
+              "total_count": 23,
+              "tests": [
+                {
+                  "id": "objects",
+                  "label": "Required typed objects",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "labels",
+                  "label": "Labels on all requested objects",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "Subset-A-B",
+                  "label": "Subset(A, B)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "Subset-D-C",
+                  "label": "Subset(D, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "Intersecting-B-C",
+                  "label": "Intersecting(B, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "Disjoint-A-C",
+                  "label": "Disjoint(A, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "Disjoint-D-B",
+                  "label": "Disjoint(D, B)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-p-A",
+                  "label": "In(p, A)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-p-B",
+                  "label": "In(p, B)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-p-C",
+                  "label": "NotIn(p, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-p-D",
+                  "label": "NotIn(p, D)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-q-A",
+                  "label": "NotIn(q, A)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-q-B",
+                  "label": "In(q, B)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-q-C",
+                  "label": "In(q, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-q-D",
+                  "label": "NotIn(q, D)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-r-A",
+                  "label": "NotIn(r, A)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-r-B",
+                  "label": "NotIn(r, B)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-r-C",
+                  "label": "In(r, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-r-D",
+                  "label": "In(r, D)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-s-A",
+                  "label": "NotIn(s, A)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-s-B",
+                  "label": "In(s, B)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-s-C",
+                  "label": "NotIn(s, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-s-D",
+                  "label": "NotIn(s, D)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                }
+              ]
+            },
+            "evidence": {
+              "objects": {
+                "A": "Set",
+                "B": "Set",
+                "C": "Set",
+                "D": "Set",
+                "p": "Point",
+                "q": "Point",
+                "r": "Point",
+                "s": "Point"
+              },
+              "labels": {
+                "A": "A",
+                "B": "B",
+                "C": "C",
+                "D": "D",
+                "p": "p",
+                "q": "q",
+                "r": "r",
+                "s": "s"
+              },
+              "predicates": [
+                {
+                  "name": "Subset",
+                  "args": [
+                    "A",
+                    "B"
+                  ]
+                },
+                {
+                  "name": "Subset",
+                  "args": [
+                    "D",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "Intersecting",
+                  "args": [
+                    "B",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "Disjoint",
+                  "args": [
+                    "A",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "Disjoint",
+                  "args": [
+                    "D",
+                    "B"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "p",
+                    "A"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "p",
+                    "B"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "p",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "p",
+                    "D"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "q",
+                    "B"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "q",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "q",
+                    "A"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "q",
+                    "D"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "r",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "r",
+                    "D"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "r",
+                    "A"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "r",
+                    "B"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "s",
+                    "B"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "s",
+                    "A"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "s",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "s",
+                    "D"
+                  ]
+                }
+              ],
+              "shapes": {
+                "C": {
+                  "type": "Circle",
+                  "center": [
+                    68.92162728041956,
+                    -102.29417187834275
+                  ],
+                  "radius": 146.69479046828718
+                },
+                "D": {
+                  "type": "Circle",
+                  "center": [
+                    138.4761826402285,
+                    -72.47288774288702
+                  ],
+                  "radius": 58.82007968217887
+                },
+                "r": {
+                  "type": "Circle",
+                  "center": [
+                    137.8254280180396,
+                    -81.93495782198104
+                  ],
+                  "radius": 4
+                },
+                "B": {
+                  "type": "Circle",
+                  "center": [
+                    -78.00123683007769,
+                    86.49270860044831
+                  ],
+                  "radius": 162.33657468555083
+                },
+                "s": {
+                  "type": "Circle",
+                  "center": [
+                    -44.86988514837052,
+                    207.01550275583617
+                  ],
+                  "radius": 4
+                },
+                "q": {
+                  "type": "Circle",
+                  "center": [
+                    -6.685211607410002,
+                    -41.812688243926644
+                  ],
+                  "radius": 4
+                },
+                "A": {
+                  "type": "Circle",
+                  "center": [
+                    34.21299537122749,
+                    110.11163980026257
+                  ],
+                  "radius": 35.490680796501636
+                },
+                "p": {
+                  "type": "Circle",
+                  "center": [
+                    29.18406086180317,
+                    127.35761233906699
+                  ],
+                  "radius": 4
+                }
+              }
+            }
+          },
+          {
+            "compiled": true,
+            "passed": true,
+            "check": {
+              "task_id": "penrose-hard-reference",
+              "passed": true,
+              "passed_count": 23,
+              "total_count": 23,
+              "tests": [
+                {
+                  "id": "objects",
+                  "label": "Required typed objects",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "labels",
+                  "label": "Labels on all requested objects",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "Subset-A-B",
+                  "label": "Subset(A, B)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "Subset-D-C",
+                  "label": "Subset(D, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "Intersecting-B-C",
+                  "label": "Intersecting(B, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "Disjoint-A-C",
+                  "label": "Disjoint(A, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "Disjoint-D-B",
+                  "label": "Disjoint(D, B)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-p-A",
+                  "label": "In(p, A)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-p-B",
+                  "label": "In(p, B)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-p-C",
+                  "label": "NotIn(p, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-p-D",
+                  "label": "NotIn(p, D)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-q-A",
+                  "label": "NotIn(q, A)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-q-B",
+                  "label": "In(q, B)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-q-C",
+                  "label": "In(q, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-q-D",
+                  "label": "NotIn(q, D)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-r-A",
+                  "label": "NotIn(r, A)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-r-B",
+                  "label": "NotIn(r, B)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-r-C",
+                  "label": "In(r, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-r-D",
+                  "label": "In(r, D)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-s-A",
+                  "label": "NotIn(s, A)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "In-s-B",
+                  "label": "In(s, B)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-s-C",
+                  "label": "NotIn(s, C)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                },
+                {
+                  "id": "NotIn-s-D",
+                  "label": "NotIn(s, D)",
+                  "passed": true,
+                  "message": "Requirement satisfied."
+                }
+              ]
+            },
+            "evidence": {
+              "objects": {
+                "A": "Set",
+                "B": "Set",
+                "C": "Set",
+                "D": "Set",
+                "p": "Point",
+                "q": "Point",
+                "r": "Point",
+                "s": "Point"
+              },
+              "labels": {
+                "A": "A",
+                "B": "B",
+                "C": "C",
+                "D": "D",
+                "p": "p",
+                "q": "q",
+                "r": "r",
+                "s": "s"
+              },
+              "predicates": [
+                {
+                  "name": "Subset",
+                  "args": [
+                    "A",
+                    "B"
+                  ]
+                },
+                {
+                  "name": "Subset",
+                  "args": [
+                    "D",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "Intersecting",
+                  "args": [
+                    "B",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "Disjoint",
+                  "args": [
+                    "A",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "Disjoint",
+                  "args": [
+                    "D",
+                    "B"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "p",
+                    "A"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "p",
+                    "B"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "p",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "p",
+                    "D"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "q",
+                    "B"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "q",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "q",
+                    "A"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "q",
+                    "D"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "r",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "r",
+                    "D"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "r",
+                    "A"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "r",
+                    "B"
+                  ]
+                },
+                {
+                  "name": "In",
+                  "args": [
+                    "s",
+                    "B"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "s",
+                    "A"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "s",
+                    "C"
+                  ]
+                },
+                {
+                  "name": "NotIn",
+                  "args": [
+                    "s",
+                    "D"
+                  ]
+                }
+              ],
+              "shapes": {
+                "C": {
+                  "type": "Circle",
+                  "center": [
+                    68.92162728041956,
+                    -102.29417187834275
+                  ],
+                  "radius": 146.69479046828718
+                },
+                "D": {
+                  "type": "Circle",
+                  "center": [
+                    138.4761826402285,
+                    -72.47288774288702
+                  ],
+                  "radius": 58.82007968217887
+                },
+                "r": {
+                  "type": "Circle",
+                  "center": [
+                    137.8254280180396,
+                    -81.93495782198104
+                  ],
+                  "radius": 4
+                },
+                "B": {
+                  "type": "Circle",
+                  "center": [
+                    -78.00123683007769,
+                    86.49270860044831
+                  ],
+                  "radius": 162.33657468555083
+                },
+                "s": {
+                  "type": "Circle",
+                  "center": [
+                    -44.86988514837052,
+                    207.01550275583617
+                  ],
+                  "radius": 4
+                },
+                "q": {
+                  "type": "Circle",
+                  "center": [
+                    -6.685211607410002,
+                    -41.812688243926644
+                  ],
+                  "radius": 4
+                },
+                "A": {
+                  "type": "Circle",
+                  "center": [
+                    34.21299537122749,
+                    110.11163980026257
+                  ],
+                  "radius": 35.490680796501636
+                },
+                "p": {
+                  "type": "Circle",
+                  "center": [
+                    29.18406086180317,
+                    127.35761233906699
+                  ],
+                  "radius": 4
+                }
+              }
+            }
+          }
+        ],
+        "repeatable": true
+      }
+    },
+    {
+      "dsl": "vegalite",
+      "difficulty": "easy",
+      "title": "Category Sales Bar Chart",
+      "file": "vegalite/easy.json",
+      "current_checker_task_id": "vega-lite-bar-v1",
+      "sha256": "a7aded7dbb7cfe02dd619b313f80dcb7bc2294a3d221862d87a612eb827f0ffb",
+      "compiled": true,
+      "passed": true,
+      "validation": {
+        "method": "existing platform checker",
+        "check": {
+          "task_id": "vega-lite-bar-v1",
+          "passed": true,
+          "passed_count": 4,
+          "total_count": 4,
+          "tests": [
+            {
+              "id": "compiles",
+              "label": "Chart compiles and executes",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "mark",
+              "label": "Required chart type",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "data",
+              "label": "Required data and visual encodings",
+              "passed": true,
+              "message": "Requirement satisfied."
+            },
+            {
+              "id": "titles",
+              "label": "Chart and axis titles",
+              "passed": true,
+              "message": "Requirement satisfied."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dsl": "vegalite",
+      "difficulty": "hard",
+      "title": "Linked Sales Explorer",
+      "file": "vegalite/hard.json",
+      "sha256": "5afcb90b0f1dd132961709402b1d175ab8f5db17a6470e3e8eb6227b18250d4e",
+      "compiled": true,
+      "passed": true,
+      "validation": {
+        "passed": true,
+        "files": [
+          "vegalite/easy.json",
+          "vegalite/hard.json"
+        ],
+        "hard_state_cases": 106,
+        "checks": [
+          "category totals",
+          "chart and axis titles",
+          "all threshold slider steps",
+          "month brush filtering",
+          "selected-point emphasis",
+          "brush persistence through empty results",
+          "clear-selection restoration"
+        ],
+        "method": "pinned Vega runtime and selection-state evaluation for the revised task"
+      }
+    }
+  ]
+}

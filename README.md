@@ -1,57 +1,29 @@
-# Eight-task example answers
+# Current six-task example answers
 
-Reference answers for the eight-task study plan: one easy and one hard task for each DSL.
+Reference answers for the current study: one easy and one hard task for each of the three DSLs. The GitHub repository name retains “8q” from the earlier plan.
 
-```text
-knitscript/
-  easy.ks
-  hard.ks
-idyll/
-  easy.idyll
-  hard.idyll
-penrose/
-  easy.substance
-  hard.substance
-vegalite/
-  easy.json
-  hard.json
-```
+| DSL | Easy | Hard | Checker units |
+| --- | --- | --- | --- |
+| Vega-Lite | [Category sales bar chart](vegalite/easy.json) | [Linked sales explorer](vegalite/hard.json) | [Task 1](https://github.com/HarryLuUMN/crowdsourcing-task-checker-units/blob/main/vegalite/task1_checker.py), [Task 2](https://github.com/HarryLuUMN/crowdsourcing-task-checker-units/blob/main/vegalite/task2_checker.py) |
+| Penrose | [Nested sets](penrose/easy.substance) | [Region diagram](penrose/hard.substance) | [Task 1](https://github.com/HarryLuUMN/crowdsourcing-task-checker-units/blob/main/penrose/task1_checker.py), [Task 2](https://github.com/HarryLuUMN/crowdsourcing-task-checker-units/blob/main/penrose/task2_checker.py) |
+| Idyll | [Quantity and price calculator](idyll/easy.idyll) | [Three-stage scroll story](idyll/hard.idyll) | [Task 1](https://github.com/HarryLuUMN/crowdsourcing-task-checker-units/blob/main/idyll/task1_checker.cjs), [Task 2](https://github.com/HarryLuUMN/crowdsourcing-task-checker-units/blob/main/idyll/task2_checker.cjs) |
 
-| DSL | Easy | Hard |
-| --- | --- | --- |
-| KnitScript | [Plain stockinette swatch](knitscript/easy.ks) | [Ribbed swatch](knitscript/hard.ks) |
-| Idyll | [Quantity and price calculator](idyll/easy.idyll) | [Linked sales explorer](idyll/hard.idyll) |
-| Penrose | [Nested sets](penrose/easy.substance) | [Sets and region membership](penrose/hard.substance) |
-| Vega-Lite | [Category sales bar chart](vegalite/easy.json) | [Linked scatterplot and category totals](vegalite/hard.json) |
+Each answer is a complete, independent program. Hard answers do not import or extend the easy answer. Both Idyll answers include the supplied article prose and all interaction code. The Penrose answers use the study’s fixed Domain and Style; all data tasks use its fixed sales dataset.
 
-Copy an answer into the corresponding CrowdCode editor. These files use CrowdCode's supplied compilers, components, Domain/Style, and fixed `/sales-data.json` dataset. Both Idyll answers include the complete supplied article and its interactions.
+[Task requirements and concept coverage](TASKS.md) mirror the current [task book](https://docs.google.com/document/d/18CcF2D1bLW4AxdWLbvx-OyqJB1OsnZ_6Ude9FIwidew). [tasks.json](tasks.json) maps each answer to its current checker ID and file.
 
-In the hard Vega-Lite answer, adjust the sales slider, drag horizontally across the scatterplot to select months, and double-click to clear the brush. The category totals follow both the slider and brush; changing the threshold preserves the selected month range.
+## Verify all six answers
 
-## Validation
-
-All eight files compile and pass the reference-answer validations in [validation-report.json](validation-report.json):
-
-- Existing platform checkers validate the five tasks whose requirements are unchanged.
-- The revised Idyll calculator passes all 220 integer quantity/price combinations and its initial values and control requirements.
-- The revised Penrose diagram passes all 23 object, label, set-relationship, and point-membership checks in two identical fixed-variation runs.
-- The revised Vega-Lite explorer passes 106 executed threshold/brush states, including empty results, selection emphasis, and clearing.
-
-Real Chrome checks also pass for both Idyll answers and the hard Vega-Lite answer. They cover both calculator sliders, 16 explorer control combinations, physical brush gestures, slider changes, and double-click clearing. See [browser-validation.json](browser-validation.json).
-
-The revised Idyll easy, Penrose hard, and Vega-Lite hard requirements differ from the old twelve-task catalog. This repository verifies their answers against the new task book; it does not install the new production task catalog or checkers. The `current_checker_task_id` fields in [tasks.json](tasks.json) identify only the five unchanged tasks.
-
-To reproduce, prepare the [CrowdCode platform](https://github.com/HarryLuUMN/crowdsource-coding-platform) Python/Node environment and run:
+Place this checkout, the [checker checkout](https://github.com/HarryLuUMN/crowdsourcing-task-checker-units), and the [CrowdCode platform checkout](https://github.com/HarryLuUMN/crowdsource-code-platform) alongside each other. Use the platform’s existing Python/Node environment:
 
 ```sh
-/path/to/platform/.venv/bin/python scripts/verify.py --platform /path/to/platform
+/path/to/crowdsource-code-platform/.venv/bin/python scripts/verify.py \
+  --platform /path/to/crowdsource-code-platform \
+  --checkers /path/to/crowdsourcing-task-checker-units
 ```
 
-With that platform running locally, Node 22+ and Chrome available:
+The command compiles every answer, runs its corresponding checker, and writes [validation-report.json](validation-report.json). The report records answer and checker source hashes plus the compiler checkout revision. A nonzero exit means at least one answer failed.
 
-```sh
-STUDIO_URL=http://127.0.0.1:8000 node scripts/verify_idyll_browser.cjs /path/to/platform
-STUDIO_URL=http://127.0.0.1:8000 node scripts/verify_vega_browser.cjs /path/to/platform
-```
+Validation covers actual compiled Penrose geometry, all calculator input pairs, Idyll stage/control combinations, and executed Vega threshold/brush states. It does not measure participant completion time or certify browser gesture handling.
 
-Set `CHROME_BIN` to override the Chrome executable. The verifiers use the platform's pinned dependencies; this repository adds no dependencies. Reports include the platform revision and answer hashes, so validation can be matched to the exact files.
+This repository update does not install task changes into the local or deployed CrowdCode platform. Earlier eight-task files and old browser reports are retained in [legacy/](legacy/) and are not part of the active six-task manifest.
